@@ -27,11 +27,11 @@ Below is the API docs for `%spaces`
 - `%spaces-reaction %replace`
 - `%spaces-reaction %remove`
 - `%spaces-reaction %remote-space` - update when you subscribe to a remote space
-- `%visa-action %invite-sent`
-- `%visa-action %invite-received`
-- `%visa-action %invite-removed`
-- `%visa-action %invite-accepted`
-- `%visa-action %kicked`
+- `%visa-reaction %invite-sent`
+- `%visa-reaction %invite-received`
+- `%visa-reaction %invite-removed`
+- `%visa-reaction %invite-accepted`
+- `%visa-reaction %kicked`
 
 ## Subscription paths
 - `/updates` - for UI and other agents that need all updates
