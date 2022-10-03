@@ -196,7 +196,7 @@ Below is the API docs for `%spaces`
 - `%visa-reaction %invite-received`
 - `%visa-reaction %invite-removed`
 - `%visa-reaction %invite-accepted` - when a new member is added with a role
-- `%visa-reaction %kicked`
+- `%visa-reaction %kicked` - when a member is kicked
 
 ## Subscription paths
 - `/updates` - for UI and other agents that need all updates
