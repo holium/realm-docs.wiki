@@ -10,16 +10,181 @@ Below is the API docs for `%spaces`
 - `/spaces/<path>/is-member/<patp>.json`
 
 ## Pokes / actions
-- `%spaces-action %add`
-- `%spaces-action %update`
-- `%spaces-action %remove`
-- `%spaces-action %leave`
-- `%visa-action %send-invite`
-- `%visa-action %invited`
-- `%visa-action %accept-invite`
-- `%visa-action %decline-invite`
-- `%visa-action %stamped`
-- `%visa-action %kick-member`
+### `%spaces-action %add`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "spaces-action",
+        "json": {
+            "add": {
+                "slug": "test-3",
+                "payload": {
+                    "name": "Test 3",
+                    "type": "group",
+                    "access": "public",
+                    "picture": "",
+                    "color": "#000000",
+                    "archetype": "community"
+                },
+                "members": {
+                    "~fes": {
+                        "roles": ["member"],
+                        "alias": "",
+                        "status": "invited"
+                    }
+                    
+                }
+            }
+
+        }
+    }
+]
+```
+
+### `%spaces-action %update`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "spaces-action",
+        "json": {
+            "update": {
+                "path": {"ship": "~dev", "space": "test-3"},
+                "payload": {
+                    "name": "Updated name"
+                }
+            }
+        }
+    }
+]
+```
+
+### `%spaces-action %remove`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "spaces-action",
+        "json": {
+            "remove": {
+                "path": {"ship": "~dev", "space": "test-3"}
+            }
+        }
+    }
+]
+```
+
+### `%spaces-action %leave`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "fes",
+        "app": "spaces",
+        "mark": "spaces-action",
+        "json": {
+            "leave": {
+                "path": {"ship": "~dev", "space": "test-3"}
+            }
+        }
+    }
+]
+```
+
+### `%visa-action %send-invite`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "visa-action",
+        "json": {
+            "send-invite": {
+                "path": {"ship": "~dev", "space": "test-3"},
+                "ship": "~fes",
+                "role": "member",
+                "message": "You should join!"
+            }
+        }
+    }
+]
+```
+
+
+### `%visa-action %accept-invite`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "bud",
+        "app": "spaces",
+        "mark": "visa-action",
+        "json": {
+            "accept-invite": {
+                "path": {"ship": "~dev", "space": "test-3"}
+            }
+        }
+    }
+]
+```
+### `%visa-action %decline-invite`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "visa-action",
+        "json": {
+            "decline-invite": {
+                "path": {"ship": "~dev", "space": "test-3"},
+            }
+        }
+    }
+]
+```
+
+### `%visa-action %kick-member`
+
+```json
+[
+    {
+        "id": 1,
+        "action": "poke",
+        "ship": "dev",
+        "app": "spaces",
+        "mark": "visa-action",
+        "json": {
+            "kick-member": {
+                "path": {"ship": "~dev", "space": "test-3"},
+                "ship": "~fes"
+            }
+        }
+    }
+]
+```
 
 ## Updates / reactions
 - `%spaces-reaction %initial`
