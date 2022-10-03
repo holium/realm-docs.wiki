@@ -1,13 +1,13 @@
 Below is the API docs for `%spaces`
 
 ## Scries
-- /spaces/all.json
-- /spaces/groups.json
-- /spaces/invitations.json
-- /spaces/<path>.json
-- /spaces/<path>/members.json
-- /spaces/<path>/members/<patp>.json
-- /spaces/<path>/is-member/<patp>.json
+- `/spaces/all.json`
+- `/spaces/groups.json`
+- `/spaces/invitations.json`
+- `/spaces/<path>.json`
+- `/spaces/<path>/members.json`
+- `/spaces/<path>/members/<patp>.json`
+- `/spaces/<path>/is-member/<patp>.json`
 
 ## Pokes / actions
 - `%spaces-action %add`
@@ -32,4 +32,8 @@ Below is the API docs for `%spaces`
 - `%visa-action %invite-removed`
 - `%visa-action %invite-accepted`
 - `%visa-action %kicked`
+
+## Subscription paths
+- `/updates` - for UI and other agents that need all updates
+- `/spaces/<path>` - space updates from a remote space
 
