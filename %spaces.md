@@ -192,10 +192,10 @@ Below is the API docs for `%spaces`
 - `%spaces-reaction %replace`
 - `%spaces-reaction %remove`
 - `%spaces-reaction %remote-space` - update when you subscribe to a remote space
-- `%visa-reaction %invite-sent`
+- `%visa-reaction %invite-sent` - when a new member is added with `role=invited`
 - `%visa-reaction %invite-received`
 - `%visa-reaction %invite-removed`
-- `%visa-reaction %invite-accepted`
+- `%visa-reaction %invite-accepted` - when a new member is added with a role
 - `%visa-reaction %kicked`
 
 ## Subscription paths
