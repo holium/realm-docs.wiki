@@ -27,7 +27,9 @@ Below is the API docs for `%spaces`
 - `%spaces-reaction %replace`
 - `%spaces-reaction %remove`
 - `%spaces-reaction %remote-space` - update when you subscribe to a remote space
-- `%visa-action %kick-member`
-- `%visa-action %kick-member`
-- `%visa-action %kick-member`
+- `%visa-action %invite-sent`
+- `%visa-action %invite-received`
+- `%visa-action %invite-removed`
+- `%visa-action %invite-accepted`
+- `%visa-action %kicked`
 
