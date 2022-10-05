@@ -1,15 +1,159 @@
 Below is the API docs for `%spaces`
 
 ## Scries
-- `/spaces/all.json`
-- `/spaces/groups.json`
-- `/spaces/invitations.json`
-- `/spaces/<path>.json`
-- `/spaces/<path>/members.json`
-- `/spaces/<path>/members/<patp>.json`
-- `/spaces/<path>/is-member/<patp>.json`
+### `/spaces/all.json`
+
+#### Response
+```json
+{
+    "spaces": {
+        "/~dev/our": {
+            "name": "~dev",
+            "theme": {
+                "windowColor": "#fff",
+                "accentColor": "#4E9EFD",
+                "inputColor": "#fff",
+                "backgroundColor": "#C4C3BF",
+                "dockColor": "#fff",
+                "mode": "light",
+                "iconColor": "rgba(95,94,88,0.3)",
+                "wallpaper": "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2832&q=100",
+                "textColor": "#333333"
+            },
+            "picture": "",
+            "path": "/~dev/our",
+            "type": "our",
+            "updatedAt": 1664811378253,
+            "color": "#000000"
+        }
+    }
+}
+```
+### `/spaces/groups.json`
+
+#### Response
+```json
+{
+    "groups": {
+        "/~dev/~2022.9.02..18.03.19": {
+            "name": "",
+            "memberCount": 2,
+            "creator": "~dev",
+            "picture": "",
+            "path": "/~dev/~2022.9.02..18.03.19",
+            "color": "0x0"
+        },
+        "/~dev/test-group": {
+            "name": "Test group",
+            "memberCount": 1,
+            "creator": "~dev",
+            "picture": "",
+            "path": "/~dev/test-group",
+            "color": "0x0"
+        }
+    }
+}
+```
+
+### `/spaces/invitations.json`
+
+#### Response
+```json
+{
+    "invitations": {
+        "/~dev/test-3": {
+            "role": "member",
+            "name": "Test 3",
+            "picture": "",
+            "path": "/~dev/test-3",
+            "message": "",
+            "type": "group",
+            "inviter": "~dev",
+            "invitedAt": 1664817038257,
+            "color": "#000000"
+        }
+    }
+}
+```
+
+### `/spaces/<path>.json`
+
+#### Response
+```json
+{
+    "space": {
+        "name": "~dev",
+        "theme": {
+            "windowColor": "#fff",
+            "accentColor": "#4E9EFD",
+            "inputColor": "#fff",
+            "backgroundColor": "#C4C3BF",
+            "dockColor": "#fff",
+            "mode": "light",
+            "iconColor": "rgba(95,94,88,0.3)",
+            "wallpaper": "https://images.unsplash.com/photo-1622547748225-3fc4abd2cca0?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=2832&q=100",
+            "textColor": "#333333"
+        },
+        "picture": "",
+        "path": "/~dev/our",
+        "type": "our",
+        "updatedAt": 1664811378253,
+        "color": "#000000"
+    }
+}
+```
+
+### `/spaces/<path>/members.json`
+
+#### Response
+```json
+{
+    "members": {
+        "~fes": {
+            "status": "invited",
+            "roles": [
+                "member"
+            ],
+            "alias": ""
+        },
+        "~dev": {
+            "status": "host",
+            "roles": [
+                "admin",
+                "owner"
+            ],
+            "alias": ""
+        }
+    }
+}
+```
+
+### `/spaces/<path>/members/<patp>.json`
+
+#### Response
+```json
+{
+    "member": {
+        "status": "invited",
+        "roles": [
+            "member"
+        ],
+        "alias": ""
+    }
+}
+```
+
+### `/spaces/<path>/is-member/<patp>.json`
+
+#### Response
+```json
+{
+    "is-member": true
+}
+```
 
 ## Pokes / actions
+
 ### `%spaces-action %add`
 
 ```json
