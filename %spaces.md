@@ -1,5 +1,7 @@
 Below is the API docs for `%spaces`
 
+A space path is similar to a group or resource path: `<patp>/<cord>`
+
 ## Scries
 
 - `/spaces/all.json`
@@ -8,7 +10,7 @@ Below is the API docs for `%spaces`
 - `/spaces/<space-path>.json`
 - `/spaces/<space-path>/members.json`
 - `/spaces/<space-path>/members/<patp>.json`
-- `/spaces/<path>/is-member/<patp>.json`
+- `/spaces/<space-path>/is-member/<patp>.json`
 
 ### `/spaces/all.json`
 
