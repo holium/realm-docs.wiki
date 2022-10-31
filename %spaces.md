@@ -1,6 +1,6 @@
 Below is the API docs for `%spaces`
 
-A space path is similar to a group or resource path: `<patp>/<cord>`
+A space path is similar to a group or resource path: `<patp>/<cord>` or `~lomder-librun/holium-workspace`
 
 ## Scries
 
