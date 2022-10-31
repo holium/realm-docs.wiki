@@ -1,6 +1,15 @@
 Below is the API docs for `%spaces`
 
 ## Scries
+
+- `/spaces/all.json`
+- `/spaces/groups.json`
+- `/spaces/invitations.json`
+- `/spaces/<space-path>.json`
+- `/spaces/<space-path>/members.json`
+- `/spaces/<space-path>/members/<patp>.json`
+- `/spaces/<path>/is-member/<patp>.json`
+
 ### `/spaces/all.json`
 
 #### Response
